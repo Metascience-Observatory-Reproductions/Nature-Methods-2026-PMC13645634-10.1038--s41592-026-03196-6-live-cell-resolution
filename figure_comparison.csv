@@ -1,0 +1,5 @@
+panel,series,file column,plotted points,file values,plotted points within tolerance,tolerance,largest |plotted - file|,"plotted - file, min to max",file time points not plotted,file values reproduced by replay.py
+4d bottom,WF resolution (line vertex),resolution (nm) / raw,110,115,110,0.01 nm,0.0037,+0.0008 to +0.0037,111-115,115
+4d bottom,SPIFFI resolution (line vertex),resolution (nm) / SPIFFI,110,115,110,0.01 nm,0.0013,-0.0003 to +0.0013,111-115,115
+4d top,WF intensity (circle centre),intensity / raw,110,115,110,0.001 AU,0.0000,+0.0000 to +0.0000,111-115,0
+4d top,SPIFFI intensity (square centre),intensity / SPIFFI,110,115,0,0.001 AU,0.0291,+0.0291 to +0.0291,111-115,0
