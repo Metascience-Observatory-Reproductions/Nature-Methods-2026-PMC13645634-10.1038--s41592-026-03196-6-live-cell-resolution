@@ -2,7 +2,7 @@
 
 **Summary**
 
-- Both resolution columns of Source Data Fig. 4 (sheet "figure4d": "resolution (nm) / raw" and "resolution (nm) / SPIFFI", 115 time points each, 230 cells) equal a level plus scaled draws of MATLAB's default normal generator (`rng(0)`, `randn`), to the sheet's 15 significant digits.
+- Both resolution columns of Source Data Fig. 4 (sheet "Sheet1", titled "figure4d": "resolution (nm) / raw" and "resolution (nm) / SPIFFI", 115 time points each, 230 cells) equal a level plus scaled draws of MATLAB's default normal generator (`rng(0)`, `randn`), to the sheet's 15 significant digits.
 - The draws are consecutive: SPIFFI uses draws 14,537–14,651 (scale 2), the widefield ("raw") column uses draws 14,882–14,996 (scale 1). Subtracting them leaves 17 distinct SPIFFI levels, each exactly 660275/k − m for whole numbers k and m, and 25 distinct widefield levels, each a three-decimal number. The levels themselves are not generator output and are not explained.
 - The paper presents the columns as the measured resolution of a live-cell time-lapse (Fig. 4d) and summarises them in the Results as "a resolution of 178.4 nm (s.d. = 3.4)" for SPIFFI and "479.0 nm (s.d. = 20.7)" for widefield. These are the mean and population SD of all 115 cells of each column, every one of which the replay reproduces.
 - Fig. 4d plots the file's resolution values point for point (220 of 220 plotted vertices within ±0.01 nm, time 1–110 s).
@@ -77,7 +77,7 @@ The Methods say: "Super-resolution image reconstruction, data analysis and MIP v
 ## Finding
 
 ```matlab
-% Source Data Fig. 4, sheet "figure4d", columns D and E (time 1-115 s, rows 4-118)
+% Source Data Fig. 4, sheet "Sheet1", titled "figure4d", columns D and E (time 1-115 s, rows 4-118)
 rng(0);                          % MATLAB's default stream (Mersenne Twister, seed 5489)
 z = randn(14997, 1);             % standard normal draws, used in order below
 
@@ -284,7 +284,7 @@ cover the rest of the reproduction.
 | file | contents |
 |---|---|
 | `README.md` | this write-up |
-| `fig4d_source_data.csv` | Source Data Fig. 4, sheet "figure4d", rows 4–118, columns A–E, transcribed |
+| `fig4d_source_data.csv` | Source Data Fig. 4, sheet "Sheet1", titled "figure4d", rows 4–118, columns A–E, transcribed |
 | `transcribe_source_data.py` | writes `fig4d_source_data.csv` from the workbook in `sources/` |
 | `replay.py` | regenerates both resolution columns with NumPy; writes `compare.csv`; exits non-zero on any mismatch |
 | `replay.m`, `zig_randn_from_state.m`, `mt19937_seed5489_state.txt` | the same in MATLAB / GNU Octave (Octave rebuilds MATLAB's randn from the seed-5489 state) |

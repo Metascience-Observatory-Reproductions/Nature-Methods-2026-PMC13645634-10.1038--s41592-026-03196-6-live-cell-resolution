@@ -1,4 +1,4 @@
-"""Regenerate the two resolution columns of Source Data Fig. 4 (sheet "figure4d") of Guo, Feletti &
+"""Regenerate the two resolution columns of Source Data Fig. 4 (sheet "Sheet1", titled "figure4d") of Guo, Feletti &
 Radenovic, "SPIFFI enables single-shot super-resolution and multidimensional imaging", Nature Methods
 23: 2077-2086 (2026), https://doi.org/10.1038/s41592-026-03196-6, from MATLAB's default random stream.
 

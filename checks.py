@@ -1,4 +1,4 @@
-"""Consistency checks for Source Data Fig. 4 (sheet "figure4d") of Guo et al. 2026, Nature Methods.
+"""Consistency checks for Source Data Fig. 4 (sheet "Sheet1", titled "figure4d") of Guo et al. 2026, Nature Methods.
 
 Reads fig4d_source_data.csv, compare.csv (written by replay.py) and fig4d_figure_points.csv (written by
 extract_figure_points.py).  Uses replay.py's own randn re-implementation for the controls.  Writes
