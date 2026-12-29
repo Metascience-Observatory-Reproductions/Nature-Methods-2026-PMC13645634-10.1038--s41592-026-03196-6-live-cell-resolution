@@ -294,6 +294,7 @@ cover the rest of the reproduction.
 | `fig4d_figure_points.csv` | plotted points of Fig. 4d (PDF coordinates and axis values) |
 | `figure_comparison.csv` | per-series agreement of Fig. 4d with the file |
 | `make_overlays.py`, `overlays/figure_4d_overlay.png` | the file's values drawn on Fig. 4d |
+| `fetch_sources.py` | downloads the published PDF that the figure scripts read into `sources/` (public PMC Open Access copy, SHA-256 checked); the scripts call it themselves |
 | `readme_table.py` | prints this README's two tables from `compare.csv` and `figure_comparison.csv` |
 | `screen/` | `rngdetect screen` output for the intensity columns and the other Source Data files |
 | `requirements.txt` | Python packages |
@@ -306,7 +307,7 @@ pip install -r requirements.txt
 python replay.py
 python checks.py
 octave --no-gui replay.m
-python make_overlays.py      # needs sources/ (the article PDF)
+python make_overlays.py   # first downloads what it reads into sources/ (fetch_sources.py)
 cd rngdetect_replay_kit && python replay.py
 ```
 

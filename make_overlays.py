@@ -21,6 +21,10 @@ import numpy as np  # noqa: E402
 
 import extract_figure_points as efp  # noqa: E402
 
+import fetch_sources
+
+fetch_sources.fetch()   # downloads what this script reads into sources/, if it is not there
+
 HERE = Path(__file__).resolve().parent
 CLIP = fitz.Rect(40, 330, 215, 512)
 ZOOM = 6                          # pixels per PDF point
